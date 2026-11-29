@@ -7,9 +7,9 @@ challenge submission (due Dec 2, 2026, 5 PM ET).
 
 Demo video v2, 2 min 19 sec, AI voiceover, with Manim animations.
 
-![SecondRead demo video](https://muse.ai/files/1273765882494389/1431323622549881/fgue3c2j5uxyx1mhpd3oqtwt/secondread-demo-video-v2.mp4)
+![SecondRead demo video](secondread-demo-video-v2.mp4)
 
-[Watch the demo video](https://muse.ai/files/1273765882494389/1431323622549881/fgue3c2j5uxyx1mhpd3oqtwt/secondread-demo-video-v2.mp4) (link expires Dec 1, 2026).
+[Watch the demo video](secondread-demo-video-v2.mp4).
 
 ## What it does
 
