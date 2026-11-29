@@ -1,10 +1,5 @@
 # SecondRead prototype, session 2 build (patient-facing features)
 
-Prototype only. The team confirmed SecondRead on Nov 28, 2026. IBM Bob
-access is unconfirmed and Bob was not used for this build (plain HTML/CSS/JS,
-solo fallback). Not submitted and not deployed anywhere. Omer handles the
-challenge submission (due Dec 2, 2026, 5 PM ET).
-
 Demo video v2, 2 min 19 sec, AI voiceover, with Manim animations.
 
 ![SecondRead demo video](secondread-demo-video-v2.mp4)
