@@ -1,6 +1,6 @@
 # SecondRead prototype, session 2 build (patient-facing features)
 
-![SecondRead demo video](https://github.com/user-attachments/assets/441e49b1-42af-4a05-b6c5-6f68062e44a7)
+[![SecondRead demo video](secondread-demo-thumbnail.png)](https://github.com/user-attachments/assets/441e49b1-42af-4a05-b6c5-6f68062e44a7)
 
 [Watch the demo video](https://github.com/user-attachments/assets/441e49b1-42af-4a05-b6c5-6f68062e44a7).
 
