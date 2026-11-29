@@ -1,13 +1,11 @@
 # Council review log for the SecondRead session 2 prototype build
 
-Built Nov 21, 2026 by Claude (claude-sonnet-4-5 via the
-Anthropic helper), per the standing rule that Claude is the default for
-code generation.
+Built Nov 21, 2026.
 
 ## What was attempted
 
 Council review was attempted through the OpenRouter helper, per the
-standing council rule (every Claude input and output reviewed by two
+standing council rule (every input and output reviewed by two
 distinct-provider frontier models, short prompts, low max-tokens).
 
 ## What actually happened. No council ran

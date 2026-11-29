@@ -75,5 +75,4 @@ but the server route above is the tested one).
 - Checklist state lives in one browser's localStorage; there is no account,
   no sync, and no reminder service yet (the "nag" is an on-page banner).
 - IBM Bob was not used for this build (access unconfirmed); the prototype
-  is plain HTML/CSS/JS generated with Claude, per the build plan's solo
-  fallback.
+  is plain HTML/CSS/JS, per the build plan's solo fallback.
