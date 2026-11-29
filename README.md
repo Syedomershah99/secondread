@@ -66,16 +66,6 @@ directly from the file system; everything works except nothing is needed
 from a server at all (localStorage still works on file:// in most browsers,
 but the server route above is the tested one).
 
-## Demo script (about 60 seconds)
-
-1. Read the sample report at the top (lines L1–L7).
-2. Read the plain-language version, then switch to اردو to show the Urdu
-   rendering of the same points.
-3. Scroll to the follow-up tracker. Due May 10, 2027, nag banner visible.
-   Tick "Book the repeat chest CT" and watch the nag change to "Booked."
-4. Show the five questions for your doctor.
-5. Flip the clinician toggle to show the SBAR summary and the DRAFT note.
-
 ## Known limits (by design)
 
 - One synthetic case only; no real patient data, no PHI.
