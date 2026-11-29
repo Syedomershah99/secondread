@@ -1,10 +1,8 @@
 # SecondRead prototype, session 2 build (patient-facing features)
 
-Demo video v2, 2 min 19 sec, AI voiceover, with Manim animations.
+<video src="https://github.com/Syedomershah99/secondread/raw/main/secondread-demo-video-v2.mp4" controls width="640"></video>
 
-![SecondRead demo video](secondread-demo-video-v2.mp4)
-
-[Watch the demo video](secondread-demo-video-v2.mp4).
+[Watch the demo video](https://github.com/Syedomershah99/secondread/raw/main/secondread-demo-video-v2.mp4).
 
 ## What it does
 
