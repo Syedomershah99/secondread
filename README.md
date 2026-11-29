@@ -1,8 +1,8 @@
 # SecondRead prototype, session 2 build (patient-facing features)
 
-<video src="https://github.com/Syedomershah99/secondread/raw/main/secondread-demo-video-v2.mp4" controls width="640"></video>
+![SecondRead demo video](https://github.com/user-attachments/assets/441e49b1-42af-4a05-b6c5-6f68062e44a7)
 
-[Watch the demo video](https://github.com/Syedomershah99/secondread/raw/main/secondread-demo-video-v2.mp4).
+[Watch the demo video](https://github.com/user-attachments/assets/441e49b1-42af-4a05-b6c5-6f68062e44a7).
 
 ## What it does
 
