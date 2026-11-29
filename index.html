@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SecondRead. Understand your radiology report</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>SecondRead. Understand your radiology report</h1>
+<div class="prototype-badge" role="alert">PROTOTYPE. Synthetic demo data only, not medical advice.</div>
+</header>
+
+<main>
+<section class="safety-banner">
+<strong>What SecondRead does</strong> SecondRead explains and organizes your report. It does not diagnose. It works only from your clinician's finished report, never from scan images.
+</section>
+
+<section class="emergency-box">
+<h2>Emergency information</h2>
+<p><strong>Get emergency care now (call 911 in the US) if you have</strong> trouble breathing, chest pain, coughing up blood, or fainting.</p>
+<p class="emergency-note">This list is general safety information, not a finding from your report.</p>
+</section>
+
+<section id="report-section">
+<h2>Section 1. Your report</h2>
+<div class="report-metadata">
+<p><strong>Exam</strong> CT chest without contrast</p>
+<p><strong>Report date</strong> November 10, 2026</p>
+<p><strong>Patient</strong> Test Patient (synthetic)</p>
+</div>
+<div class="report-text">
+<p class="report-line"><span class="line-number">L1</span> "Reason for exam, cough for three weeks."</p>
+<p class="report-line"><span class="line-number">L2</span> "Comparison. No prior chest CT is available for comparison."</p>
+<p class="report-line"><span class="line-number">L3</span> "The lungs are clear except for a 7 mm nodule in the right lower lobe."</p>
+<p class="report-line"><span class="line-number">L4</span> "There is no fluid around the lungs."</p>
+<p class="report-line"><span class="line-number">L5</span> "The heart size is normal."</p>
+<p class="report-line"><span class="line-number">L6</span> "Impression. Small 7 mm nodule in the right lower lobe, likely benign in appearance."</p>
+<p class="report-line"><span class="line-number">L7</span> "Recommend repeat chest CT in 6 months to confirm the nodule is stable."</p>
+</div>
+<div class="report-input">
+<label for="user-report">Paste your own report (optional)</label>
+<textarea id="user-report" rows="8" placeholder="Paste your report text here..."></textarea>
+<p class="input-note">In this prototype, the features below work with the sample report. Pasted text is shown here only; it is not analysed, so nothing is guessed.</p>
+</div>
+</section>
+
+<section id="plain-language-section">
+<h2>Section 2. What your report says, in plain words</h2>
+<div class="language-switcher">
+<button class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+<button class="lang-btn" data-lang="ur" aria-pressed="false">اردو</button>
+<button class="lang-btn" data-lang="hi" aria-pressed="false">हिन्दी</button>
+<button class="lang-btn" data-lang="es" aria-pressed="false">Español</button>
+</div>
+<div id="plain-language"></div>
+<p class="translation-note">Translations are prototype renderings. Have a qualified medical translator check them before clinical use.</p>
+</section>
+
+<section id="followup-section">
+<h2>Section 3. Your follow-up checklist</h2>
+<div id="followup-nag"></div>
+<div id="followup-tracker"></div>
+<p class="followup-note">The 6-month interval comes from line L7 of your report.</p>
+</section>
+
+<section id="questions-section">
+<h2>Section 4. Questions for your doctor</h2>
+<div id="doctor-questions"></div>
+</section>
+
+<section id="clinician-section">
+<h2>Section 5. Clinician view</h2>
+<p class="clinician-label">The clinician toggle is a credibility layer, not the lead view. The draft note is marked DRAFT and is for clinician review only.</p>
+<button id="clinician-toggle" aria-pressed="false">Show clinician view</button>
+<div id="clinician-view" hidden>
+<h3>SBAR Summary</h3>
+<div id="sbar"></div>
+<h3>Draft clinical note</h3>
+<div id="draft-note"></div>
+</div>
+</section>
+
+<section id="how-section">
+<h2>Section 6. How this prototype works</h2>
+<ul class="how-list">
+<li>Deterministic quote-based extraction. Every claim cites an exact line from your report</li>
+<li>No diagnosis. SecondRead explains, it does not diagnose</li>
+<li>No image reading. It works only from the finished report text</li>
+<li>Synthetic data only. The sample report is entirely synthetic for demonstration</li>
+<li><strong>Red-flag tier</strong> is Routine, based only on the report recommending a 6-month repeat scan (L7). No emergency language appears in this report.</li>
+<li>If a report does not support a tier, SecondRead says so instead of guessing.</li>
+</ul>
+</section>
+</main>
+
+<footer>
+<p>SecondRead prototype, AI Builders Challenge, session 2 build. Team confirmed Nov 28, 2026. Submission due Dec 2, 2026, 5 PM ET (Omer handles submission).</p>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
